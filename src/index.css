@@ -1,0 +1,16 @@
+
+
+
+.popup {
+    border: 5px solid red;
+    margin: 2rem;
+    padding: 2rem;
+    text-align: center;
+}
+
+.popup-none {
+    border-color: white;
+    margin: 2rem;
+    padding: 2rem;
+    text-align: center;
+}
